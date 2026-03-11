@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Smart Attendance System</string>
+    <string-array name="leave_types">
+        <item>Medical</item>
+        <item>Personal</item>
+        <item>Emergency</item>
+    </string-array>
+</resources>
